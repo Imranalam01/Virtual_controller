@@ -1,4 +1,4 @@
-# Mobile Virtual Gamepad for Steam & Epic Games
+# Mobile Virtual Gamepad
 
 A network-based virtual gamepad solution that allows your mobile device to act as an Xbox 360 controller for Steam and Epic Games on Windows.
 
